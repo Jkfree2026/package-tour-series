@@ -1,0 +1,138 @@
+ChatGPT 이미지 프롬프트 · 장가계 편
+
+사용 방법
+1) ChatGPT 새 대화를 열고 아래 [처음 한 번 붙여 넣기] 문장을 먼저 보냅니다.
+2) 이어서 장면별 프롬프트를 하나씩 붙여 넣고, 나온 이미지를 지정된 파일명으로 저장합니다.
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\장가계\images\
+4) 마음에 들지 않으면 '같은 구도로 다시, 글자 없이' 라고 요청하세요.
+
+[처음 한 번 붙여 넣기]
+지금부터 여행 다큐멘터리 영상에 쓸 이미지를 여러 장 만들 거예요. 모든 이미지는 16:9 가로(1792x1024 이상)로, 사진처럼 사실적인 여행 다큐멘터리 스타일, 부드러운 자연광, 옅은 안개, 늦봄의 초록 숲 분위기로 통일해 주세요. 이미지 안에 글자, 간판, 숫자, 로고, 워터마크는 절대 넣지 마세요. 사람이 나오는 경우 50대 후반 한국인 부부(남자는 남색 바람막이, 여자는 베이지 재킷과 챙 모자)로 통일하고 뒷모습이나 옆모습으로 작게 넣어 주세요.
+
+────────── 장면 01 · 오프닝 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene01.png
+Aerial view at dawn of hundreds of towering vertical sandstone pillars rising out of a sea of clouds in Wulingyuan, Zhangjiajie, pine trees clinging to the pillar tops, golden sunrise light from the left. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 02 · 장가계 4박 5일
+저장 파일명: scene02.png
+Majestic wide view of Zhangjiajie sandstone pillar forest under soft morning light, layered peaks fading into blue mist, generous empty sky area in the upper third for a title. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 06 · 4억 년 된 모래바위
+저장 파일명: scene06.png
+Close, dramatic view of the layered quartz sandstone cliff face of a Zhangjiajie pillar, horizontal rock strata and vertical cracks clearly visible, small pine trees growing from ledges, mist behind. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 07 · 봉우리 3천여 개
+저장 파일명: scene07.png
+Vast panorama of a forest of thousands of sandstone pillars in Wulingyuan stretching to the horizon, some pillars over 200 meters tall, valleys filled with soft mist, wide establishing shot. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 08 · 아바타의 떠다니는 산
+저장 파일명: scene08.png
+Several isolated sandstone pillars whose bases are completely hidden by thick white clouds so the green-topped summits appear to float in the sky, ethereal and fantastical yet photorealistic. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 09 · 토가족의 땅
+저장 파일명: scene09.png
+Traditional Tujia wooden stilt houses (diaojiaolou) with dark tiled roofs along a green river valley in western Hunan, an elderly local woman in traditional indigo Tujia clothing walking on a stone path, morning light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 13 · 72기루 야경 (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene13.png
+Night view of a huge multi-tiered traditional Tujia-style wooden tower complex built against a cliff in Zhangjiajie city, illuminated with warm golden lights, reflections on water in front, blue hour sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 14 · 장가계 시내 호텔
+저장 파일명: scene14.png
+Clean modern hotel twin room with large window overlooking a misty green mountain at dusk, neutral tones, soft lamp light, travel suitcase by the bed, no people. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 16 · 케이블카 7,455m (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene16.png
+View from inside a small gondola cable car climbing steeply above green forested ridges toward a massive misty mountain, the cable line stretching ahead, a small city visible far below. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 17 · 귀곡잔도 (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene17.png
+A narrow walkway with railings bolted to the side of a sheer vertical limestone cliff high on a mountain, deep forested drop below, mist drifting, a Korean couple in their late 50s (man in a navy windbreaker, woman in a beige jacket and light sun hat), seen from behind or in side view, small in the frame walking along it. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 18 · 유리잔도
+저장 파일명: scene18.png
+Glass-floored cliffside skywalk on a mountain, looking down through the transparent glass floor at a dizzying forested drop, visitors' feet in red fabric shoe covers, mist below. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 19 · 천문동 131.5m (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene19.png
+Massive natural arch cave piercing straight through a mountain peak, Tianmen Cave, seen from below, a very long steep staircase climbing up toward the opening, sky visible through the arch, mist. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 20 · 999개 계단
+저장 파일명: scene20.png
+Extremely long, steep stone staircase of 999 steps leading up to a giant natural arch in a mountain, small figures of visitors climbing, red lanterns-free, misty atmosphere, view from the bottom. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 21 · 통천대도 99굽이 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene21.png
+Aerial view of a dramatic mountain road with dozens of tight hairpin switchbacks zigzagging up a steep green mountainside, a small bus on the road, light mist. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 22 · 천문호선쇼
+저장 파일명: scene22.png
+Large outdoor night theatre performance in a mountain valley, dozens of performers in flowing white costumes on a stage set against an illuminated cliff, dramatic stage lighting and haze, audience silhouettes in foreground. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 24 · 백룡엘리베이터 326m (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene24.png
+A tall glass-and-steel outdoor elevator shaft attached to the face of a sheer sandstone cliff, rising over 300 meters among pillar peaks, glass cabins visible, misty morning. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 25 · 원가계 미혼대 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene25.png
+View from a stone-railed viewing platform over a deep valley packed with layered sandstone pillars receding into mist, a Korean couple in their late 50s (man in a navy windbreaker, woman in a beige jacket and light sun hat), seen from behind or in side view, small in the frame at the railing looking out. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 26 · 아바타 할렐루야산 (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene26.png
+A single tall isolated sandstone pillar with trees on its flat top rising from the valley, surrounded by clouds so it looks like a floating island, dramatic yet natural light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 27 · 천하제일교 (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene27.png
+A natural stone bridge arching between two sandstone peaks high above a misty gorge, trees growing on top of the bridge, seen from a nearby viewpoint. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 28 · 어필봉
+저장 파일명: scene28.png
+A cluster of slender pointed sandstone peaks resembling upturned calligraphy brushes standing in a misty valley at Tianzi Mountain, pine trees on the tips, soft afternoon light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 29 · 천자산 운해
+저장 파일명: scene29.png
+Sea of clouds flowing around the peaks of Tianzi Mountain seen from a high ridge, only the green summits poking through the white cloud layer, bright soft light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 30 · 십리화랑
+저장 파일명: scene30.png
+A small open-sided sightseeing monorail tram running along a valley floor, flanked on both sides by tall sculpted sandstone peaks like a painted scroll, green forest, gentle mist. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 31 · 금편계곡 7.5km (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene31.png
+Flat stone footpath beside a crystal-clear shallow stream at the bottom of a gorge, towering sandstone pillars above, a macaque monkey sitting on a rock by the path, dappled sunlight. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 33 · 유리다리 430m (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene33.png
+A very long slender white glass-bottomed suspension bridge spanning a deep green canyon between two cliffs, tiny visitors walking across, mist in the canyon below. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 34 · 세 겹 강화유리 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene34.png
+Looking straight down through the transparent glass floor of a high bridge at a green canyon 300 meters below, visitors' shoe-covered feet at the frame edges, slightly vertiginous. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 35 · 협곡 아래 계곡길
+저장 파일명: scene35.png
+Wooden walkway beside a cascading waterfall and emerald pools at the bottom of a lush narrow canyon, ferns and moss, soft diffused light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 36 · 보봉호 유람선 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene36.png
+Calm emerald lake enclosed by steep sandstone peaks, a small tour boat gliding across, a small wooden boat near the shore with a woman in traditional Tujia costume, reflections on still water. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 37 · 황룡동굴 (실사 사진을 못 구했을 때 사용)
+저장 파일명: scene37.png
+Vast limestone cave interior with countless stalactites and stalagmites lit by colorful but tasteful accent lights, an underground river with a small boat, walkway with railings. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 38 · 정해신침 약 19m
+저장 파일명: scene38.png
+A single extremely tall slender stalagmite column about 19 meters high rising from a cave floor pool, dramatically lit from below with warm light, dark cave around it. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 39 · 공연 · 마사지
+저장 파일명: scene39.png
+Colorful indoor folk performance on stage with dancers in traditional Tujia and Miao ethnic costumes with silver headdresses, warm stage lights, audience in the foreground in silhouette. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 43 · 엔딩 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene43.png
+Sunset over a sea of clouds with silhouetted sandstone pillars in Zhangjiajie, warm orange and violet sky, calm and contemplative mood, wide shot. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 썸네일 배경
+저장 파일명: thumb.png
+Dramatic close view of towering Zhangjiajie sandstone pillars piercing a sea of clouds at golden sunrise, strong contrast, vivid but natural colors, the main pillar placed on the right third, the left half of the frame calmer sky and clouds for a title. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, light mist, lush late-spring greenery, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.

@@ -1,0 +1,23 @@
+실사 사진·영상 검색 목록 · 장가계 편
+아래 장면은 실제 모습이 중요한 곳입니다. 무료 사이트에서 찾은 파일을 photos\sceneNN.jpg (영상은 photos\sceneNN.mp4)로 저장해 주세요.
+못 찾은 장면은 ChatGPT 이미지(images\sceneNN.png)로 대신합니다.
+받은 사이트와 작가 이름을 photos\출처.txt 에 한 줄씩 적어 주시면 설명란 출처 표기를 제가 만들어 드립니다.
+
+검색 사이트: Pexels https://www.pexels.com/ko-kr/  ·  Pixabay https://pixabay.com/ko/  ·  Unsplash https://unsplash.com/ko
+
+장면 01 · 오프닝  →  검색어: zhangjiajie aerial clouds   저장: photos\scene01.jpg 또는 .mp4
+장면 13 · 72기루 야경  →  검색어: 72 Qi Lou Zhangjiajie night / 七十二奇楼   저장: photos\scene13.jpg 또는 .mp4
+장면 16 · 케이블카 7,455m  →  검색어: Tianmen mountain cable car   저장: photos\scene16.jpg 또는 .mp4
+장면 17 · 귀곡잔도  →  검색어: Tianmen mountain cliff walkway   저장: photos\scene17.jpg 또는 .mp4
+장면 19 · 천문동 131.5m  →  검색어: Tianmen cave / 天门洞   저장: photos\scene19.jpg 또는 .mp4
+장면 21 · 통천대도 99굽이  →  검색어: Tianmen mountain 99 bends road   저장: photos\scene21.jpg 또는 .mp4
+장면 24 · 백룡엘리베이터 326m  →  검색어: Bailong elevator Zhangjiajie   저장: photos\scene24.jpg 또는 .mp4
+장면 25 · 원가계 미혼대  →  검색어: Yuanjiajie viewpoint   저장: photos\scene25.jpg 또는 .mp4
+장면 26 · 아바타 할렐루야산  →  검색어: Avatar Hallelujah mountain / Southern Sky Column   저장: photos\scene26.jpg 또는 .mp4
+장면 27 · 천하제일교  →  검색어: First Bridge Under Heaven Zhangjiajie   저장: photos\scene27.jpg 또는 .mp4
+장면 31 · 금편계곡 7.5km  →  검색어: Golden Whip Stream Zhangjiajie   저장: photos\scene31.jpg 또는 .mp4
+장면 33 · 유리다리 430m  →  검색어: Zhangjiajie glass bridge   저장: photos\scene33.jpg 또는 .mp4
+장면 34 · 세 겹 강화유리  →  검색어: glass bridge walk canyon   저장: photos\scene34.jpg 또는 .mp4
+장면 36 · 보봉호 유람선  →  검색어: Baofeng lake Zhangjiajie   저장: photos\scene36.jpg 또는 .mp4
+장면 37 · 황룡동굴  →  검색어: Yellow Dragon Cave Zhangjiajie   저장: photos\scene37.jpg 또는 .mp4
+장면 43 · 엔딩  →  검색어: zhangjiajie sunset   저장: photos\scene43.jpg 또는 .mp4

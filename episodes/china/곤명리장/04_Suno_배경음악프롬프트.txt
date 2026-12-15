@@ -1,0 +1,30 @@
+Suno 배경음악 프롬프트 · 곤명·리장 편 (모두 가사 없는 연주곡)
+
+먼저 확인할 것
+장가계 편처럼 이미 만들어 둔 Suno 곡(장가계\music\ 119곡)에서 고르면 새로 만들 필요가 없습니다.
+제가 그 폴더에서 분위기에 맞는 곡을 골라 추천드리고, 맞는 곡이 없을 때만 아래 프롬프트로 새로 만드시면 됩니다.
+
+사용 방법
+1) Suno에서 Custom 모드를 켜고 Instrumental(연주곡)을 켭니다. 가사 칸은 비워 둡니다.
+2) Style 칸에 아래 문장을 붙여 넣습니다. Exclude styles(제외 스타일)가 있으면 'vocals, choir, lyrics, rap'을 넣습니다.
+3) 두 곡이 나오면 더 차분한 쪽을 저장합니다. 수익화 영상에는 유료 플랜에서 만든 곡을 쓰세요.
+4) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\곤명 리장\music\
+
+────────── 오프닝 (0:00~0:51, 1분 안팎)
+저장 파일명: bgm_opening.mp3
+Style: majestic cinematic travel documentary opening, soaring strings and French horn over soft taiko pulse, bamboo flute melody evoking snow mountains at sunrise, slowly building, awe and warmth, 80 BPM, instrumental, no vocals
+
+────────── 여행 본편 1 (0부터 이해하기 ~ 2일차, 0:51~5:27, 4분 30초 안팎)
+저장 파일명: bgm_main1.mp3
+Style: calm travel documentary underscore inspired by Yunnan folk music, gentle hulusi and plucked guitar-like strings, light hand percussion, warm pads, journey and curiosity, minimal melody that sits under narration, 86 BPM, instrumental, no vocals
+
+────────── 여행 본편 2 (3일차 옥룡설산 ~ 상품 비교, 5:27~10:04, 4분 40초 안팎)
+저장 파일명: bgm_main2.mp3
+Style: serene and spacious ambient travel score, airy pads and soft piano, distant bamboo flute, delicate harp like flowing glacier water, peaceful and bright, sits quietly under narration, 74 BPM, instrumental, no vocals
+
+────────── 엔딩 (10:04~끝, 30초 안팎)
+저장 파일명: bgm_ending.mp3
+Style: warm reflective travel documentary ending, piano and erhu duet over soft strings, sunset over snow mountains and an old town, gentle resolution with a hopeful final chord, 70 BPM, instrumental, no vocals
+
+음량 처리(제가 최종본에 반영)
+나레이션 구간은 배경음악을 약 -20dB 수준으로 낮추고, 나레이션이 없는 오프닝·전환·엔딩 구간은 0.5초 동안 부드럽게 올립니다. 최종 음량은 유튜브 기준 약 -14 LUFS로 맞춥니다.

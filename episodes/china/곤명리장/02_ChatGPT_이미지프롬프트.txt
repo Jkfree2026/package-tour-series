@@ -1,0 +1,123 @@
+ChatGPT 이미지 프롬프트 · 곤명·리장 편
+
+사용 방법
+1) ChatGPT 새 대화를 열고 아래 [처음 한 번 붙여 넣기] 문장을 먼저 보냅니다.
+2) 이어서 장면별 프롬프트를 하나씩 붙여 넣고, 나온 이미지를 지정된 파일명으로 저장합니다.
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\곤명 리장\images\
+4) 마음에 들지 않으면 '같은 구도로 다시, 글자 없이' 라고 요청하세요.
+5) '실사 사진 권장' 장면(22·27)은 실제 사진을 photos\ 에 넣으면 그것을 우선 씁니다. 이미지도 예비로 만들어 두세요.
+
+[처음 한 번 붙여 넣기]
+지금부터 여행 다큐멘터리 영상에 쓸 이미지를 여러 장 만들 거예요. 모든 이미지는 16:9 가로(1792x1024 이상)로, 사진처럼 사실적인 여행 다큐멘터리 스타일, 부드러운 자연광, 맑고 건조한 운남의 겨울(파란 하늘, 높은 산의 눈, 누런 풀과 상록수) 분위기로 통일해 주세요. 이미지 안에 글자, 간판, 숫자, 로고, 워터마크는 절대 넣지 마세요. 사람이 나오는 경우 50대 후반 한국인 부부(남자는 남색 패딩 점퍼, 여자는 베이지 롱패딩과 니트 모자)로 통일하고 뒷모습이나 옆모습으로 작게 넣어 주세요.
+
+────────── 장면 01 · 오프닝 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene01.png
+Day-and-night contrast view of Lijiang Old Town in Yunnan: the jagged snow-covered peaks of Jade Dragon Snow Mountain glowing in bright morning sun above, and below a sea of dark tiled roofs with rows of red lanterns along the eaves, willow trees, deep blue winter sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 02 · 곤명·리장 3박 5일
+저장 파일명: scene02.png
+Lijiang Old Town in Yunnan seen from a hillside in soft morning light: a sea of dark grey tiled roofs with upturned eaves, a few willow trees, snow-capped mountains on the horizon under clear blue sky, generous empty sky area in the upper third for a title. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 06 · 해발 1,000~3,000m 고원
+저장 파일명: scene06.png
+Vast Yunnan plateau landscape in winter sunshine: rolling red-earth hills, patchwork terraced fields in brown and green, layers of blue mountain ridges fading into the distance, a small village with white houses, clear blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 07 · 봄의 도시 춘성 · 해발 약 1,890m
+저장 파일명: scene07.png
+Kunming city in Yunnan on a clear winter day: modern high-rise buildings beside a large blue lake, hills behind, blooming pink cherry and camellia trees in a lakeside park in the foreground, bright sunshine. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 12 · 리장의 주인, 나시족
+저장 파일명: scene12.png
+A traditional Naxi courtyard house in Lijiang with dark tiled roofs, carved wooden doors and windows, potted flowers, an elderly woman in traditional Naxi blue dress with a sheepskin cape seen from behind, snow mountain glimpsed over the roof, soft morning light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 13 · 동파문자 · 2003 세계기록유산
+저장 파일명: scene13.png
+An old hand-made paper manuscript laid open on a wooden table, covered with colorful hand-drawn pictographic symbols resembling small drawings of people, animals, mountains and the sun, a brush and ink stone beside it, warm window light, no modern letters. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 14 · 차마고도의 길목
+저장 파일명: scene14.png
+An ancient stone-paved mountain trail winding along a steep valley in Yunnan, a small caravan of horses and mules carrying bundles of tea bricks led by a man in old-style clothing seen from behind, snow peaks in the distance, historical atmosphere. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 18 · 고속열차 약 3시간 30분~4시간
+저장 파일명: scene18.png
+View through the large window of a modern Chinese high-speed train running through the mountains of Yunnan, layered ridges and deep green valleys with terraced fields outside, winter sunshine, clean bright train interior with the backs of two seats in the foreground. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 19 · 대리 경유 상품
+저장 파일명: scene19.png
+Wide view of Dali in Yunnan: a long range of high mountains with snow on the summits, a plain with white-walled Bai villages with black ink paintings under the eaves, a long blue lake, three ancient white pagodas in the middle distance, clear winter sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 20 · 호도협, 호랑이 전설 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene20.png
+Tiger Leaping Gorge in Yunnan: a raging white-water river rushing through a very narrow rocky gorge, a huge boulder in the middle of the rapids, sheer cliffs rising thousands of meters on both sides, snow peaks at the top, dramatic scale. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 21 · 옥룡설산 × 하바설산 · 금사강
+저장 파일명: scene21.png
+High aerial view down a very deep V-shaped gorge between two massive snow-capped mountains, a narrow turquoise river far below, a thin road cut into the mountainside, winter afternoon light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 22 · 상호도협 · 에스컬레이터 (실사 사진 예비용)
+저장 파일명: scene22.png
+A viewing platform with railings at the bottom of Tiger Leaping Gorge right beside roaring rapids and a giant rock, a covered escalator and stone stairs climbing the cliff behind, a middle-aged Korean couple in winter jackets seen from behind on the platform. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 23 · 미니 트레킹 · 포함 여부 확인
+저장 파일명: scene23.png
+A narrow ancient mountain trail cut into a steep slope high above a deep gorge, a small wooden guesthouse terrace with a view of jagged snow peaks across the gorge, a middle-aged Korean couple in hiking clothes seen from behind on the trail, bright winter sun. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 26 · 옥룡설산 5,596m (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene26.png
+The thirteen jagged snow-covered peaks of Jade Dragon Snow Mountain stretching across the frame like a lying silver dragon, glaciers on the slopes, dark forest at the base, brilliant blue winter sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 27 · 운삼평 약 3,200m (실사 사진 예비용)
+저장 파일명: scene27.png
+A wooden boardwalk crossing a frosty golden alpine meadow surrounded by tall dark spruce forest, a towering snow-capped peak rising right behind, a middle-aged Korean couple in winter jackets seen from behind walking on the boardwalk, clear blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 28 · 빙천공원 상부역 약 4,500m
+저장 파일명: scene28.png
+A long wooden staircase boardwalk climbing across a snowy rocky slope near a glacier at very high altitude, jagged white peaks above, a cable car line in the distance, tourists in heavy down jackets small in the scene, intense blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 29 · 백수하 · 람월곡 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene29.png
+Blue Moon Valley in Lijiang: turquoise and emerald pools cascading over white limestone terraces, a snow-capped mountain behind, golden winter grass and pine trees, bright sunshine. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 30 · 물빛은 빛과 날씨 따라
+저장 파일명: scene30.png
+Close view of clear icy-blue water flowing over smooth white limestone steps forming small waterfalls, frost on the edges, sunlight sparkling, a wooden walkway at the side. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 31 · 인상여강 · 야외 공연 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene31.png
+A huge open-air theater with a red rammed-earth stage and walls, hundreds of performers in colorful ethnic costumes riding horses and singing, a massive snow-capped mountain directly behind under a blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 32 · 흑룡담 공원 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene32.png
+Black Dragon Pool in Lijiang on a clear day: a white marble arch bridge and a multi-tiered wooden pavilion on calm green water, the snow-capped Jade Dragon Snow Mountain reflected perfectly in the pool, willow trees. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 33 · 수허고진 · 차마고도 마을
+저장 파일명: scene33.png
+A quiet old Naxi village street in Shuhe near Lijiang: stone-paved lane, a clear stream with a small stone bridge, wooden shop houses with dark tiled roofs, a horse-drawn cart with colorful saddle cloth, willow trees, soft afternoon light, a middle-aged Korean couple small in the scene. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 34 · 리장 고성 · 1997 세계유산
+저장 파일명: scene34.png
+Lijiang Old Town: a clear canal running beside a stone-paved lane, old two-storey wooden houses with dark tiled roofs and carved windows, a large wooden waterwheel, willow trees, red lanterns, late afternoon golden light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 35 · 고성 야경 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene35.png
+Lijiang Old Town at night: countless red lanterns glowing along the eaves, reflections dancing on a narrow canal, a small stone bridge, visitors strolling, deep blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 38 · 서산 용문 · 전지 조망
+저장 파일명: scene38.png
+A narrow stone path and carved stone gate clinging to a steep cliff high above a huge blue lake, the city of Kunming spreading along the far shore, ornate red and green painted archway, bright sunshine. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 39 · 운남민족촌 · 관도고진 · 석림
+저장 파일명: scene39.png
+A colorful ethnic minority village park in Kunming: a white Dai-style stupa cluster, a red and gold painted pavilion, an ornate archway gate, palm trees and flowers, clear sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 40 · 해경공원 · 붉은부리갈매기 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene40.png
+Hundreds of white black-headed gulls in winter plumage with red bills and red legs flying over a lakeside promenade in Kunming, a wide lake and distant hills, people on the promenade, a middle-aged Korean couple seen from behind watching the birds, late afternoon sun. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 45 · 엔딩 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene45.png
+Golden sunset over Lijiang Old Town roofs with Jade Dragon Snow Mountain glowing pink and gold in the distance, a middle-aged Korean couple seen from behind sitting on a hillside terrace looking at the view. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 46 · 다음 편 예고 · 구독
+저장 파일명: scene46.png
+Misty karst peaks rising along a calm green river at dawn in Guilin, a bamboo raft with a fisherman, layered silhouettes of limestone mountains, soft pastel sky, generous empty area for text. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, clear dry winter season in Yunnan with deep blue sky, snow on high peaks, golden grass and evergreen forests, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.

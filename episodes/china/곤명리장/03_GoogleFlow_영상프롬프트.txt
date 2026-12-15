@@ -1,0 +1,54 @@
+Google Flow 영상 프롬프트 · 곤명·리장 편
+
+사용 방법
+1) Flow에서 '이미지로 동영상 만들기(Frames to Video)'를 고르고, 같은 번호의 ChatGPT 이미지(sceneNN.png)를 시작 프레임으로 넣습니다.
+   이미지 없이 '텍스트로 동영상'으로 만들어도 됩니다.
+2) 비율 16:9(가로), 길이 8초. 소리는 꺼도 됩니다(최종본에서 배경음악과 나레이션으로 덮습니다).
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\곤명 리장\flow\  파일명: sceneNN.mp4
+4) 장면이 8초보다 길면 제가 속도를 살짝 늦추고 마지막 화면을 이어 붙여 맞춥니다.
+5) 사람이 나오면 한국인 중년 부부 뒷모습으로, 화면 안에 글자가 생기면 다시 만들어 주세요.
+
+────────── 장면 01 · 오프닝
+저장 파일명: scene01.mp4   권장 길이: 8초 (장면 길이 약 10초)
+카메라: slow time-lapse from day to dusk with a gentle rise
+Slow gentle rise over old-town rooftops below jagged snow-covered peaks; the light shifts from bright morning sun on the snow to blue dusk as rows of red lanterns light up along the eaves, crisp clear air. Camera: slow time-lapse from day to dusk with a gentle rise. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 20 · 호도협, 호랑이 전설
+저장 파일명: scene20.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow tilt up from the rapids to the cliffs
+Slow tilt up from the thundering white-water rapids around a giant boulder to the towering sheer cliffs of a deep gorge, mist rising from the river, snow peaks appearing at the top. Camera: slow tilt up from the rapids to the cliffs. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 26 · 옥룡설산 5,596m
+저장 파일명: scene26.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: slow lateral pan along the ridge
+Slow lateral pan along the long jagged ridge of a snow-capped mountain range under a brilliant blue sky, glaciers glinting in the sun, a few thin clouds drifting by. Camera: slow lateral pan along the ridge. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 29 · 백수하 · 람월곡
+저장 파일명: scene29.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow aerial glide over the terraced pools
+Slow aerial glide over vivid turquoise pools stepping down white limestone terraces, water gently spilling over each step, a snow mountain rising in the background, bright winter sun. Camera: slow aerial glide over the terraced pools. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 31 · 인상여강 · 야외 공연
+저장 파일명: scene31.mp4   권장 길이: 8초 (장면 길이 약 14초)
+카메라: slow wide push-in toward the stage
+Slow wide push-in toward a huge red open-air stage where hundreds of performers in ethnic costumes move in formation, a giant snow mountain towering behind under blue sky. Camera: slow wide push-in toward the stage. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 32 · 흑룡담 공원
+저장 파일명: scene32.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: very slow push-in toward the reflection
+Very slow push-in across a calm pool toward a white arch bridge and a tiered pavilion, a snow-capped mountain perfectly reflected in the still water, slight ripples. Camera: very slow push-in toward the reflection. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 35 · 고성 야경
+저장 파일명: scene35.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: slow tracking shot along the canal
+Slow tracking shot along a lantern-lit canal in an old town at night, warm red lanterns reflected in the flowing water, people crossing a small stone bridge, gentle movement. Camera: slow tracking shot along the canal. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 40 · 해경공원 · 붉은부리갈매기
+저장 파일명: scene40.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: slow pan following the flying gulls
+Slow pan following a flock of white gulls swirling over a lakeside promenade, wings catching the late afternoon sun, lake and distant hills behind. Camera: slow pan following the flying gulls. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 45 · 엔딩
+저장 파일명: scene45.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow pull-back and gentle rise
+Slow pull-back and gentle rise over a sea of old tiled roofs at sunset, a distant snow mountain glowing pink and gold, a couple seen from behind sitting on a terrace. Camera: slow pull-back and gentle rise. No text, no signs with letters. Photorealistic, natural colors, 16:9.

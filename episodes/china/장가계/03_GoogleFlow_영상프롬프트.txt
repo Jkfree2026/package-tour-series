@@ -1,0 +1,48 @@
+Google Flow 영상 프롬프트 · 장가계 편
+
+사용 방법
+1) Flow에서 '이미지로 동영상 만들기(Frames to Video)'를 고르고, 같은 번호의 ChatGPT 이미지(sceneNN.png)를 시작 프레임으로 넣습니다.
+   이미지 없이 '텍스트로 동영상'으로 만들어도 됩니다.
+2) 비율 16:9(가로), 길이 8초. 소리는 꺼도 됩니다(최종본에서 배경음악과 나레이션으로 덮습니다).
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\장가계\flow\  파일명: sceneNN.mp4
+4) 장면이 8초보다 길면 제가 속도를 살짝 늦추고 마지막 화면을 이어 붙여 맞춥니다.
+
+────────── 장면 01 · 오프닝
+저장 파일명: scene01.mp4   권장 길이: 8초 (장면 길이 약 9초)
+카메라: slow ascending push-in
+Slow drone shot rising upward and gliding forward between towering sandstone pillars wrapped in drifting clouds at sunrise, pine trees on the summits, clouds moving gently. Camera: slow ascending push-in. Mood: majestic, calm. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 16 · 케이블카 7,455m
+저장 파일명: scene16.mp4   권장 길이: 8초 (장면 길이 약 15초)
+카메라: smooth forward motion, gentle tilt up at the end
+Point-of-view shot from a gondola cable car gliding steadily upward over forested ridges toward a towering misty mountain, the cable stretching ahead, slight sway. Camera: smooth forward motion, gentle tilt up at the end. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 21 · 통천대도 99굽이
+저장 파일명: scene21.mp4   권장 길이: 8초 (장면 길이 약 11초)
+카메라: slow overhead glide and gentle rotation
+Top-down drone shot slowly tracking a small shuttle bus winding along a mountain road with many tight hairpin switchbacks on a steep green slope, mist drifting. Camera: slow overhead glide and gentle rotation. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 25 · 원가계 미혼대
+저장 파일명: scene25.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow sideways track then gentle push-in
+Slow lateral dolly along a stone viewing platform revealing a deep valley of layered sandstone pillars with mist drifting between them, a middle-aged couple at the railing seen from behind. Camera: slow sideways track then gentle push-in. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 31 · 금편계곡 7.5km
+저장 파일명: scene31.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: steady gimbal walk forward, slight tilt up to the pillars
+Slow forward walking shot along a flat stone path beside a clear rippling stream in a deep gorge, towering pillars above, a macaque monkey on a rock turns its head. Camera: steady gimbal walk forward, slight tilt up to the pillars. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 34 · 세 겹 강화유리
+저장 파일명: scene34.mp4   권장 길이: 8초 (장면 길이 약 15초)
+카메라: forward walk with tilt down and up
+Slow walking point-of-view shot across a glass-bottomed bridge, camera tilting down to reveal the deep green canyon far below through the transparent floor, then tilting back up to the horizon. Camera: forward walk with tilt down and up. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 36 · 보봉호 유람선
+저장 파일명: scene36.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: slow forward glide with subtle pan right
+Smooth tracking shot from a tour boat gliding across a calm emerald lake surrounded by steep green peaks, gentle wake on the water, mist on the peaks. Camera: slow forward glide with subtle pan right. No text. Photorealistic, natural colors, 16:9.
+
+────────── 장면 43 · 엔딩
+저장 파일명: scene43.mp4   권장 길이: 8초 (장면 길이 약 10초)
+카메라: almost static, very slow pull-back
+Very slow time-lapse style shot of clouds flowing around silhouetted sandstone pillars at sunset, warm orange to violet sky, light rays. Camera: almost static, very slow pull-back. No text. Photorealistic, natural colors, 16:9.
