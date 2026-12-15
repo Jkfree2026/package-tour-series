@@ -1,0 +1,30 @@
+Suno 배경음악 프롬프트 · 계림·양삭 편 (모두 가사 없는 연주곡)
+
+먼저 확인할 것
+곤명·리장 편처럼 사용자 music 폴더(곤명 리장\music\ 11곡, 장가계\music\ 119곡)에서 고르면 새로 만들 필요가 없습니다.
+최종 합성 때 제가 그 폴더에서 분위기에 맞는 곡을 골라 쓰고, 맞는 곡이 없을 때만 아래 프롬프트로 새로 만드시면 됩니다.
+새로 만들면 저장 위치: D:\00중국 패키지투어시리즈(20261213)\계림 양삭\music\
+
+사용 방법
+1) Suno에서 Custom 모드를 켜고 Instrumental(연주곡)을 켭니다. 가사 칸은 비워 둡니다.
+2) Style 칸에 아래 문장을 붙여 넣습니다. Exclude styles(제외 스타일)가 있으면 'vocals, choir, lyrics, rap'을 넣습니다.
+3) 두 곡이 나오면 더 차분한 쪽을 저장합니다. 수익화 영상에는 유료 플랜에서 만든 곡을 쓰세요.
+
+────────── 오프닝 (0:00~1:00 안팎)
+저장 파일명: bgm_opening.mp3
+Style: serene cinematic travel documentary opening, bamboo flute (dizi) melody over soft guzheng arpeggios and warm strings, misty river at dawn among karst peaks, slowly blooming, peaceful wonder, 76 BPM, instrumental, no vocals
+
+────────── 여행 본편 1 (0부터 이해하기 ~ 2일차, 약 5분)
+저장 파일명: bgm_main1.mp3
+Style: gentle travel documentary underscore inspired by southern Chinese folk music, light guzheng plucks and soft hand drum, warm pads, curious and relaxed walking pace, minimal melody that sits under narration, 88 BPM, instrumental, no vocals
+
+────────── 여행 본편 2 (3일차 양삭 ~ 상품 비교, 약 5분)
+저장 파일명: bgm_main2.mp3
+Style: calm flowing ambient travel score, soft piano and erhu over airy pads, flowing river and bamboo rafts, light pizzicato, bright but quiet, sits under narration, 80 BPM, instrumental, no vocals
+
+────────── 엔딩 (마지막 30초 안팎)
+저장 파일명: bgm_ending.mp3
+Style: warm reflective travel documentary ending, guzheng and piano duet over soft strings, sunset over karst peaks and a river, gentle resolution with a hopeful final chord, 70 BPM, instrumental, no vocals
+
+음량 처리(제가 최종본에 반영, 곤명 v2·v3와 같게)
+나레이션 구간은 배경음악을 약 -24dB 수준으로 아주 작게, 나레이션이 없는 오프닝·전환·엔딩 구간만 0.5초 동안 부드럽게 올립니다. 최종 음량은 약 -14 LUFS.

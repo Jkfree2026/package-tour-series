@@ -1,0 +1,137 @@
+ChatGPT 이미지 프롬프트 · 계림·양삭 편
+
+사용 방법
+1) ChatGPT 새 대화를 열고 아래 [처음 한 번 붙여 넣기] 문장을 먼저 보냅니다.
+2) 이어서 장면별 프롬프트를 하나씩 붙여 넣고, 나온 이미지를 지정된 파일명으로 저장합니다.
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\계림 양삭\images\
+4) 마음에 들지 않으면 '같은 구도로 다시, 글자 없이' 라고 요청하세요.
+5) '실사 사진 권장' 장면(40 상공산)은 실제 사진을 photos\ 에 넣으면 그것을 우선 씁니다. 이미지도 예비로 만들어 두세요.
+6) Flow 영상 장면도 같은 번호 이미지를 먼저 만들어 두면 Flow 시작 화면과 예비 화면으로 함께 씁니다.
+
+[처음 한 번 붙여 넣기]
+지금부터 여행 다큐멘터리 영상에 쓸 이미지를 여러 장 만들 거예요. 모든 이미지는 16:9 가로(1792x1024 이상)로, 사진처럼 사실적인 여행 다큐멘터리 스타일, 부드러운 자연광, 중국 계림·양삭의 겨울(늘푸른 카르스트 봉우리, 옅은 물안개, 잔잔한 초록 강, 부드럽게 흐린 하늘) 분위기로 통일해 주세요. 이미지 안에 글자, 간판, 숫자, 로고, 워터마크는 절대 넣지 마세요. 사람이 나오는 경우 50대 후반 한국인 부부(남자는 남색 경량 패딩, 여자는 베이지 트렌치코트와 얇은 머플러)로 통일하고 뒷모습이나 옆모습으로 작게 넣어 주세요.
+
+────────── 장면 01 · 오프닝 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene01.png
+Dawn on the Li River near Guilin: dozens of steep green karst peaks rising straight out of a calm misty river in layered silhouettes, a single bamboo raft with a boatman gliding across the mirror-like water, soft pastel pink and blue sky, like a living Chinese ink-wash landscape. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 02 · 계림·양삭 3박 5일 (정보 카드 배경)
+저장 파일명: scene02.png
+Panoramic view over Guilin city from a hilltop: a wide green river winding between countless rounded karst peaks, the city low-rise buildings scattered among the hills, soft morning haze, generous empty sky area in the upper third for a title. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 06 · 석회암이 빚은 카르스트 봉우리
+저장 파일명: scene06.png
+Countless isolated steep limestone karst towers rising from a flat green plain with rice fields and a winding river, small villages between them, layered peaks fading into blue haze, aerial view, mild winter day with soft sunshine. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 07 · 2014 유네스코 세계자연유산
+저장 파일명: scene07.png
+A classic Guilin landscape: a clear green river reflecting rows of rounded karst peaks, bamboo groves along the bank, a few water buffalo grazing in the shallows, soft hazy light, serene and timeless. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 09 · 계림 = 계수나무(목서) 숲
+저장 파일명: scene09.png
+Close-up of an osmanthus tree branch covered with tiny clusters of golden-orange fragrant flowers, a traditional Chinese garden pavilion and a misty karst hill softly blurred in the background, warm light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 11 · 장족의 땅, 광서
+저장 파일명: scene11.png
+A traditional ethnic minority village in the hills of northern Guangxi: wooden stilt houses with dark tiled roofs, terraced rice fields stepping down the slopes, an elderly woman in traditional embroidered dress seen from behind carrying a bamboo basket, soft morning light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 12 · 노래로 말하는 여인, 유삼저
+저장 파일명: scene12.png
+A young woman in a traditional Zhuang ethnic costume with an embroidered headscarf standing on a riverside rock singing, seen from the side at a distance, a calm river and karst peaks behind, a few people on a bamboo raft listening, soft golden late-afternoon light, painterly atmosphere. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 13 · 20위안 지폐 속 이강
+저장 파일명: scene13.png
+The famous Li River bend near Xingping: a calm wide river reflecting a row of green karst peaks, a small bamboo raft in the middle, soft clear morning light, a fisherman on a bamboo raft near the far bank, wide view. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 14 · 가마우지 낚시
+저장 파일명: scene14.png
+An elderly fisherman in a straw hat standing on a narrow bamboo raft holding a glowing lantern at blue dusk, two black cormorants perched on a bamboo pole, karst peak silhouettes reflected in the still river. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 18 · 상비산 · 계림의 상징 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene18.png
+Elephant Trunk Hill in Guilin: a green-topped limestone hill shaped like an elephant drinking from the river, a large round arch between its trunk and legs with the river flowing through, calm water reflecting the arch to form a full circle, bamboo rafts nearby, soft morning light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 19 · 수월동 · 물 위의 달
+저장 파일명: scene19.png
+Close view of a round natural stone arch over a calm river, its perfect reflection forming a bright full circle like a moon on the water, green vegetation on the rock, a middle-aged Korean couple in light down jackets seen from behind on the riverside path taking a photo. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 20 · 첩채산 · 시내 전망
+저장 파일명: scene20.png
+View from the top of Diecai Hill in Guilin: a stone stairway and a small pavilion in the foreground, below the Li River winding through the city among many rounded karst peaks, mild hazy winter light, a middle-aged Korean couple seen from behind at the railing. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 21 · 요산 케이블카 · 봉우리 바다
+저장 파일명: scene21.png
+A chairlift-style cable car climbing a forested mountain slope near Guilin, below and beyond an endless sea of karst peaks stretching to the horizon in layered blue haze, soft afternoon light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 22 · 종유동굴 · 노적암 또는 은자암 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene22.png
+Inside a huge limestone cave near Guilin: towering stalactites and stalagmites lit by soft colored lights in blue, gold and green, a still underground pool reflecting the formations like a mirror, a paved walkway with railings. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 23 · 공연 · 상품마다 다름
+저장 파일명: scene23.png
+A large indoor theater stage in Guilin during a colorful show: dancers in vivid ethnic minority costumes in a sweeping formation, a projected backdrop of misty karst mountains and a river, dramatic stage lighting, the audience seen as dark silhouettes in the foreground. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 24 · 동서항 · 저녁 산책
+저장 파일명: scene24.png
+An old restored street in Guilin at early evening: grey brick buildings with dark tiled roofs and wooden balconies, warm lanterns and shop lights glowing, a stone-paved lane with strolling visitors, a middle-aged Korean couple seen from behind, deep blue sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 25 · 전신 마사지 · 팁은 별도
+저장 파일명: scene25.png
+A calm traditional Chinese massage room: two massage beds with clean white towels, warm wooden panels, a small potted orchid, soft warm lamp light, wooden foot basins on the floor, no people. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 28 · 세외도원 · 도화원기의 이상향 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene28.png
+A peaceful riverside village landscape in Yangshuo: wooden stilt houses and a covered wind-and-rain bridge over a clear green stream, small wooden boats, rice fields and karst peaks behind, blossoming trees, soft morning light. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 29 · 여의봉 · 케이블카와 유리다리 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene29.png
+A glass-floored walkway and a suspension bridge along a ridge high on a karst peak in Yangshuo, below a forest of green peaks and a winding river, a cable car gondola in the distance, a middle-aged Korean couple in light jackets seen from behind on the walkway. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 30 · 십리화랑 · 그림 같은 길
+저장 파일명: scene30.png
+A quiet country road in Yangshuo lined with karst peaks on both sides, a few cyclists on bicycles, yellow rapeseed and green vegetable fields, a small river with a stone bridge, soft sunny day. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 31 · 대나무 뗏목 · 겨울엔 확인
+저장 파일명: scene31.png
+A bamboo raft with two seats and a small parasol floating on a calm clear green river in Yangshuo, a boatman with a long pole at the back, a middle-aged Korean couple sitting on the raft seen from behind, karst peaks and bamboo groves on both banks. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 32 · 맥주어 · 계림 쌀국수
+저장 파일명: scene32.png
+A restaurant table in Yangshuo: a large plate of whole river fish braised in a red sauce with tomatoes, peppers and green onions, a bowl of Guilin rice noodles with sliced beef, peanuts and herbs, side dishes, warm light, view of karst hills through the window. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 33 · 양삭 서가 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene33.png
+West Street in Yangshuo at early evening: a stone-paved pedestrian street lined with old two-storey buildings with dark tiled roofs, cafes and shops glowing with warm lights and red lanterns, a karst peak rising directly behind the rooftops, strolling visitors. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 34 · 인상유삼저 · 2004년 첫 공연 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene34.png
+A huge open-air night performance on the Li River: hundreds of performers on bamboo rafts holding glowing red lanterns in long curving lines across the dark water, a row of illuminated karst peaks behind, misty atmosphere, spectacular lighting. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 35 · 야외 공연 · 겨울 밤 방한
+저장 파일명: scene35.png
+Rows of outdoor tiered seats at a riverside open-air theater at night, audience members wrapped in warm jackets and scarves, a middle-aged Korean couple seen from behind, in the distance lit karst peaks and glowing lights on the river. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 38 · 이강 유람 · 계림~양삭 약 83km (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene38.png
+View from the open deck of a modern Li River cruise boat: the wide green river winding between endless rows of steep karst peaks like folding screens, another cruise boat ahead, bamboo groves along the banks, soft morning mist, a middle-aged Korean couple seen from behind at the railing. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 40 · 상공산 · 이강 굽이 전망 (실사 사진 예비용)
+저장 파일명: scene40.png
+View from the summit viewpoint of Xianggong Hill: the Li River making a great sweeping bend far below, wrapped around by countless karst peaks fading into soft mist, early morning golden light, a stone viewing platform with railings in the foreground. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 41 · 양강사호 야간 유람선 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene41.png
+Night cruise in central Guilin: a small tour boat gliding along a lake channel past illuminated arched bridges and pavilions glowing in gold, blue and purple lights, reflections dancing on the water, trees lit from below. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 42 · 일월쌍탑 · 금탑과 은탑 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene42.png
+The Sun and Moon Twin Pagodas in Guilin at night: a tall golden pagoda and a silver-white pagoda standing side by side in a lake, both brightly illuminated, their reflections shimmering on the dark water, deep blue night sky. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 47 · 엔딩 (Flow 영상의 시작 이미지로도 사용)
+저장 파일명: scene47.png
+Golden sunset over the Li River: layered karst peak silhouettes glowing in orange and pink, a bamboo raft on the shimmering water, a middle-aged Korean couple seen from behind sitting on a riverside terrace watching the view. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, mild humid winter season in Guilin and Yangshuo, southern China: lush evergreen karst peaks, light morning mist, calm green rivers, soft hazy sky, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.
+
+────────── 장면 48 · 다음 편 예고 · 하이난 싼야 (정보 카드 배경)
+저장 파일명: scene48.png
+※ 이 장면만 계림이 아닌 하이난 싼야 해변입니다. ChatGPT에 '이번 한 장은 계림 분위기 말고 하이난 싼야 바닷가로' 라고 먼저 말한 뒤 붙여 넣으세요.
+A wide tropical beach in Sanya, Hainan Island, on a sunny winter day: soft white sand, turquoise sea, coconut palm trees leaning over the shore, gentle waves, a few small islands on the horizon, clear blue sky, generous empty area for text. Photorealistic travel documentary photograph, 16:9 wide landscape, soft natural light, warm tropical winter in Sanya on Hainan Island, southern China, with no karst peaks, high detail, cinematic but natural colors. Absolutely no text, letters, signs, captions, watermarks or logos in the image.

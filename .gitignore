@@ -1,0 +1,12 @@
+# 큰 미디어 파일은 PC 작업 폴더에만 둡니다
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+output/
+__pycache__/

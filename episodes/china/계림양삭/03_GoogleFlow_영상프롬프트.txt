@@ -1,0 +1,65 @@
+Google Flow 영상 프롬프트 · 계림·양삭 편
+
+사용 방법
+1) Flow에서 '이미지로 동영상 만들기(Frames to Video)'를 고르고, 같은 번호의 ChatGPT 이미지(sceneNN.png)를 시작 프레임으로 넣습니다.
+   이미지 없이 '텍스트로 동영상'으로 만들어도 됩니다.
+2) 비율 16:9(가로), 길이 8초. 소리는 꺼도 됩니다(최종본에서 배경음악과 나레이션으로 덮습니다).
+3) 저장 위치: D:\00중국 패키지투어시리즈(20261213)\계림 양삭\flow\  파일명: sceneNN.mp4
+4) 장면이 8초보다 길면 제가 속도를 살짝 늦추고 마지막 화면을 이어 붙여 맞춥니다.
+5) 사람이 나오면 한국인 중년 부부 뒷모습으로, 화면 안에 글자가 생기면 다시 만들어 주세요.
+6) 우하단의 별 모양 생성 표시는 제가 지웁니다(곤명 편과 같은 방식).
+
+────────── 장면 01 · 오프닝
+저장 파일명: scene01.mp4   권장 길이: 8초 (장면 길이 약 16초)
+카메라: slow forward glide over the misty river
+Slow forward glide low over a calm misty river toward layered karst peaks at dawn, a bamboo raft drifting across, mist slowly lifting and the sky warming from blue to soft gold. Camera: slow forward glide over the misty river. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 18 · 상비산 · 계림의 상징
+저장 파일명: scene18.mp4   권장 길이: 8초 (장면 길이 약 16초)
+카메라: very slow push-in toward the arch
+Very slow push-in across calm water toward a limestone hill shaped like an elephant drinking from the river, the round arch and its reflection forming a full circle, a bamboo raft drifting slowly. Camera: very slow push-in toward the arch. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 22 · 종유동굴 · 노적암 또는 은자암
+저장 파일명: scene22.mp4   권장 길이: 8초 (장면 길이 약 16초)
+카메라: slow glide through the cave
+Slow glide along a cave walkway past towering stalactites and stalagmites glowing in soft colored lights, a still pool perfectly reflecting the formations. Camera: slow glide through the cave. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 28 · 세외도원 · 도화원기의 이상향
+저장 파일명: scene28.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow boat-level glide along the stream
+Slow glide at water level along a clear stream past wooden stilt houses and a covered bridge, karst peaks behind, gentle ripples, peaceful morning light. Camera: slow boat-level glide along the stream. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 29 · 여의봉 · 케이블카와 유리다리
+저장 파일명: scene29.mp4   권장 길이: 8초 (장면 길이 약 18초)
+카메라: slow aerial orbit around the ridge walkway
+Slow aerial orbit around a glass walkway on a karst ridge, revealing an endless forest of green peaks and a winding river below, a cable car gondola passing in the distance. Camera: slow aerial orbit around the ridge walkway. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 33 · 양삭 서가
+저장 파일명: scene33.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow tracking shot down the street
+Slow forward tracking shot down a lantern-lit stone-paved street at dusk, warm shop lights glowing, a karst peak rising behind the rooftops, people strolling. Camera: slow tracking shot down the street. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 34 · 인상유삼저 · 2004년 첫 공연
+저장 파일명: scene34.mp4   권장 길이: 8초 (장면 길이 약 16초)
+카메라: slow wide pan across the river stage
+Slow wide pan across a dark river where long lines of glowing red lanterns on bamboo rafts move in formation, illuminated karst peaks behind, mist drifting. Camera: slow wide pan across the river stage. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 38 · 이강 유람 · 계림~양삭 약 83km
+저장 파일명: scene38.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow forward cruise along the river
+Slow forward movement along a wide green river between rows of steep karst peaks, morning mist drifting between the hills, a cruise boat ahead, gentle water ripples. Camera: slow forward cruise along the river. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 41 · 양강사호 야간 유람선
+저장 파일명: scene41.mp4   권장 길이: 8초 (장면 길이 약 13초)
+카메라: slow cruise under an illuminated bridge
+Slow gliding movement along a lit city lake channel at night, passing under an illuminated arched bridge, colorful reflections rippling on the water. Camera: slow cruise under an illuminated bridge. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 42 · 일월쌍탑 · 금탑과 은탑
+저장 파일명: scene42.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: very slow push-in toward the pagodas
+Very slow push-in across a dark lake toward a golden pagoda and a silver pagoda glowing side by side, reflections shimmering on the water. Camera: very slow push-in toward the pagodas. No text, no signs with letters. Photorealistic, natural colors, 16:9.
+
+────────── 장면 47 · 엔딩
+저장 파일명: scene47.mp4   권장 길이: 8초 (장면 길이 약 12초)
+카메라: slow pull-back and gentle rise
+Slow pull-back and gentle rise from a riverside terrace at sunset, revealing layered karst silhouettes glowing orange and a bamboo raft on the shimmering river. Camera: slow pull-back and gentle rise. No text, no signs with letters. Photorealistic, natural colors, 16:9.
